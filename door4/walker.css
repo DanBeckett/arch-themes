@@ -1,0 +1,11 @@
+@define-color selected-text #dbbc7f;
+@define-color text #d3c6aa;
+@define-color base #2d353b;
+@define-color border #d3c6aa;
+@define-color foreground #d3c6aa;
+@define-color background #2d353b;
+
+@define-color foreground #d3c6aa; /** medium / dark **/
+@define-color background #2d353b; /** medium **/
+@define-color background #272e33; /** dark **/
+@define-color color1 #a7c080;

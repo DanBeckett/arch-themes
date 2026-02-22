@@ -1,0 +1,6 @@
+@define-color foreground #d3c6aa; /** medium / dark **/
+@define-color background #2d353b; /** medium **/
+@define-color background #272e33; /** dark **/
+
+@define-color foreground-transparent rgba(211,198,170,0.5);
+@define-color background-transparent rgba(45,53,59,0.5);
